@@ -1,0 +1,5 @@
+aiofiles==25.1.0
+pyaes==1.6.1
+pymediainfo==6.1.0
+PySocks==1.7.1
+srigram==2.4.0

@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  tgbot:
+    build: .
+    container_name: tgbot-app
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+      - ./sessions:/app/sessions
+    ports:
+      - "8080:8080"
+    environment:
+      # Put your real bot token and API credentials here if you want them outside the code.
+      # BOT_TOKEN: "your_bot_token"
+      # API_ID: "your_api_id"
+      # API_HASH: "your_api_hash"
+      # PROXY settings can also be configured through environment variables if you update the code.
+      PYTHONUNBUFFERED: "1"
